@@ -1,0 +1,6 @@
+{
+  "name": "Comet Catch",
+  "description": "Slide your collector paddle to catch falling golden comets and dodge crimson meteors in a fast-paced one-screen arcade game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
